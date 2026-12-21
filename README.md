@@ -1,8 +1,8 @@
 <img src="./assets/banner.svg" alt="Kael Zhang — Native apps. Everyday tools. macOS, Android, open source." width="100%" />
 
-# Hi, I'm Kael.
+# Kael Zhang — macOS & Android App Developer
 
-I build native apps for capturing ideas, learning languages, and enjoying personal media. My open-source work spans **macOS and Android**, with a focus on **local-first workflows and thoughtful interfaces**.
+I build open-source, local-first apps for **screenshot capture, English learning, and personal media** on **macOS and Android**. My work uses Swift, Rust, and Kotlin, with a focus on native interfaces and everyday utility.
 
 **[Website ↗](https://kaelzhang.com)** · [All repositories](https://github.com/KaelZhang321?tab=repositories) · [中文简介 ↓](#中文简介)
 
